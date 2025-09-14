@@ -1,0 +1,322 @@
+{
+  "Mathematics": [
+    {
+      "question": "What is the value of π rounded to two decimal places?",
+      "answers": ["3.14", "3.15", "3.12", "3.10"],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "question": "Which branch of mathematics studies shapes and their properties?",
+      "answers": ["Algebra", "Calculus", "Geometry", "Statistics"],
+      "correct": 2,
+      "points": 2
+    },
+    {
+      "question": "What is the square root of 144?",
+      "answers": ["10", "12", "14", "16"],
+      "correct": 1,
+      "points": 3
+    },
+    {
+      "question": "Who developed the theory of probability with Blaise Pascal?",
+      "answers": ["Fermat", "Euler", "Gauss", "Descartes"],
+      "correct": 0,
+      "points": 4
+    },
+    {
+      "question": "What is the smallest prime number greater than 100?",
+      "answers": ["101", "103", "107", "109"],
+      "correct": 0,
+      "points": 5
+    }
+  ],
+  "Mythology": [
+    {
+      "question": "In Greek mythology, who is the god of the sea?",
+      "answers": ["Zeus", "Poseidon", "Ares", "Apollo"],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "question": "What is the name of Thor’s hammer in Norse mythology?",
+      "answers": ["Stormbreaker", "Mjolnir", "Aegis", "Gram"],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "question": "Who was the Roman equivalent of the Greek goddess Athena?",
+      "answers": ["Venus", "Minerva", "Juno", "Diana"],
+      "correct": 1,
+      "points": 3
+    },
+    {
+      "question": "Which creature had the body of a lion, wings of an eagle, and the head of a human?",
+      "answers": ["Griffin", "Sphinx", "Chimera", "Harpy"],
+      "correct": 1,
+      "points": 4
+    },
+    {
+      "question": "In Hindu mythology, who is the preserver of the universe?",
+      "answers": ["Brahma", "Vishnu", "Shiva", "Indra"],
+      "correct": 1,
+      "points": 5
+    }
+  ],
+  "Sports": [
+    {
+      "question": "In which sport is the term 'home run' used?",
+      "answers": ["Baseball", "Cricket", "Football", "Tennis"],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "question": "Which country won the FIFA World Cup in 2018?",
+      "answers": ["Germany", "France", "Brazil", "Spain"],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "question": "How many players are on a standard basketball team on the court?",
+      "answers": ["5", "6", "7", "11"],
+      "correct": 0,
+      "points": 3
+    },
+    {
+      "question": "Which tennis player has won the most Grand Slam titles (men’s)?",
+      "answers": ["Nadal", "Federer", "Djokovic", "Sampras"],
+      "correct": 2,
+      "points": 4
+    },
+    {
+      "question": "In which year were the first modern Olympic Games held?",
+      "answers": ["1896", "1900", "1920", "1936"],
+      "correct": 0,
+      "points": 5
+    }
+  ],
+  "Geography": [
+    {
+      "question": "What is the capital city of France?",
+      "answers": ["Rome", "Paris", "Madrid", "Berlin"],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "question": "Which is the largest desert in the world?",
+      "answers": ["Sahara", "Gobi", "Kalahari", "Antarctic"],
+      "correct": 3,
+      "points": 2
+    },
+    {
+      "question": "Which river flows through Baghdad?",
+      "answers": ["Euphrates", "Nile", "Tigris", "Jordan"],
+      "correct": 2,
+      "points": 3
+    },
+    {
+      "question": "Mount Kilimanjaro is located in which country?",
+      "answers": ["Kenya", "Ethiopia", "Tanzania", "Uganda"],
+      "correct": 2,
+      "points": 4
+    },
+    {
+      "question": "What is the smallest country in the world by area?",
+      "answers": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
+      "correct": 1,
+      "points": 5
+    }
+  ],
+  "History": [
+    {
+      "question": "Who was the first President of the United States?",
+      "answers": ["Lincoln", "Washington", "Jefferson", "Adams"],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "question": "In which year did World War II end?",
+      "answers": ["1943", "1944", "1945", "1946"],
+      "correct": 2,
+      "points": 2
+    },
+    {
+      "question": "Which empire built the Colosseum?",
+      "answers": ["Greek", "Roman", "Byzantine", "Ottoman"],
+      "correct": 1,
+      "points": 3
+    },
+    {
+      "question": "Who was known as the 'Iron Lady'?",
+      "answers": ["Theresa May", "Margaret Thatcher", "Angela Merkel", "Indira Gandhi"],
+      "correct": 1,
+      "points": 4
+    },
+    {
+      "question": "What year did the Berlin Wall fall?",
+      "answers": ["1987", "1988", "1989", "1990"],
+      "correct": 2,
+      "points": 5
+    }
+  ],
+  "Art": [
+    {
+      "question": "Who painted the Mona Lisa?",
+      "answers": ["Van Gogh", "Michelangelo", "Da Vinci", "Picasso"],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "question": "Which art movement did Salvador Dalí belong to?",
+      "answers": ["Cubism", "Surrealism", "Impressionism", "Expressionism"],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "question": "In which country is the Louvre Museum located?",
+      "answers": ["Italy", "France", "Spain", "Germany"],
+      "correct": 1,
+      "points": 3
+    },
+    {
+      "question": "The Starry Night was painted in which year?",
+      "answers": ["1889", "1890", "1895", "1900"],
+      "correct": 0,
+      "points": 4
+    },
+    {
+      "question": "Which painter cut off part of his ear?",
+      "answers": ["Picasso", "Van Gogh", "Monet", "Rembrandt"],
+      "correct": 1,
+      "points": 5
+    }
+  ],
+  "Celebrities": [
+    {
+      "question": "Which singer is known as the 'King of Pop'?",
+      "answers": ["Elvis Presley", "Michael Jackson", "Prince", "Justin Bieber"],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "question": "Who played Jack in the movie Titanic?",
+      "answers": ["Brad Pitt", "Tom Cruise", "Leonardo DiCaprio", "Johnny Depp"],
+      "correct": 2,
+      "points": 2
+    },
+    {
+      "question": "Which actress played Hermione in the Harry Potter films?",
+      "answers": ["Emma Watson", "Keira Knightley", "Natalie Portman", "Anne Hathaway"],
+      "correct": 0,
+      "points": 3
+    },
+    {
+      "question": "Which celebrity founded the beauty brand Fenty?",
+      "answers": ["Rihanna", "Beyoncé", "Lady Gaga", "Kylie Jenner"],
+      "correct": 0,
+      "points": 4
+    },
+    {
+      "question": "Which actor has won the most Oscars?",
+      "answers": ["Meryl Streep", "Daniel Day-Lewis", "Katharine Hepburn", "Jack Nicholson"],
+      "correct": 2,
+      "points": 5
+    }
+  ],
+  "Animals": [
+    {
+      "question": "What is the fastest land animal?",
+      "answers": ["Cheetah", "Lion", "Horse", "Gazelle"],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "question": "Which animal is known as the 'King of the Jungle'?",
+      "answers": ["Tiger", "Lion", "Elephant", "Leopard"],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "question": "Which mammal lays eggs?",
+      "answers": ["Platypus", "Kangaroo", "Whale", "Dolphin"],
+      "correct": 0,
+      "points": 3
+    },
+    {
+      "question": "What is the largest species of shark?",
+      "answers": ["Great White", "Tiger Shark", "Whale Shark", "Hammerhead"],
+      "correct": 2,
+      "points": 4
+    },
+    {
+      "question": "How many legs does a lobster have?",
+      "answers": ["6", "8", "10", "12"],
+      "correct": 2,
+      "points": 5
+    }
+  ],
+  "Music": [
+    {
+      "question": "Who is known as the 'King of Rock and Roll'?",
+      "answers": ["Michael Jackson", "Elvis Presley", "Freddie Mercury", "John Lennon"],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "question": "Which instrument has 88 keys?",
+      "answers": ["Guitar", "Piano", "Violin", "Drums"],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "question": "Which band released the album 'Abbey Road'?",
+      "answers": ["The Beatles", "Pink Floyd", "Rolling Stones", "Queen"],
+      "correct": 0,
+      "points": 3
+    },
+    {
+      "question": "What is the real name of rapper Eminem?",
+      "answers": ["Marshall Mathers", "Curtis Jackson", "Calvin Broadus", "Shawn Carter"],
+      "correct": 0,
+      "points": 4
+    },
+    {
+      "question": "Which composer wrote the opera 'The Magic Flute'?",
+      "answers": ["Mozart", "Beethoven", "Bach", "Handel"],
+      "correct": 0,
+      "points": 5
+    }
+  ],
+  "Books": [
+    {
+      "question": "Who wrote 'Romeo and Juliet'?",
+      "answers": ["Chaucer", "Shakespeare", "Milton", "Dickens"],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "question": "Which novel begins with the line 'Call me Ishmael'?",
+      "answers": ["Moby-Dick", "Great Expectations", "War and Peace", "Don Quixote"],
+      "correct": 0,
+      "points": 2
+    },
+    {
+      "question": "Who is the author of 'The Hobbit'?",
+      "answers": ["C.S. Lewis", "Tolkien", "Rowling", "George R.R. Martin"],
+      "correct": 1,
+      "points": 3
+    },
+    {
+      "question": "Which dystopian novel features Big Brother?",
+      "answers": ["1984", "Fahrenheit 451", "Brave New World", "The Handmaid’s Tale"],
+      "correct": 0,
+      "points": 4
+    },
+    {
+      "question": "Who wrote 'One Hundred Years of Solitude'?",
+      "answers": ["Pablo Neruda", "Gabriel García Márquez", "Isabel Allende", "Mario Vargas Llosa"],
+      "correct": 1,
+      "points": 5
+    }
+  ]
+}
