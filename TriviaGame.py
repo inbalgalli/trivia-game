@@ -1,10 +1,14 @@
+# GENERAL CR 1: note if you would use type checks (mypy): you would see some problems with the code
+# GENERAL CR 2: Why not use some kind of CLI library like click or argparse ot typer? everything is much simpler
+# GENERAL CR 3: You are not checking that the questions input has the right structure, this is very problematic, especially if the user provides the questions paths
+
 import random
 import requests
 import html
 import json
-from pathlib import Path
+from pathlib import Path  # thank you for using pathlib and NOT os.path
 import logging
-from collections import defaultdict
+from collections import defaultdict  # CR: this is a nice touch
 
 
 from config import (
@@ -20,13 +24,15 @@ logger = logging.getLogger(__name__)
 logging.basicConfig(
     filename=LOGS_PATH,
     filemode="a",
-    level=logging.INFO,
+    level=logging.INFO,  # CR: if you using a logger and dotenv, let me control the logging level from the .env file (with some default)
     format="%(asctime)s - %(levelname)s - %(message)s",
 )
 
 
+# CR: this class is way too long
 class TriviaGame:
     def __init__(self, use_api: bool, num_questions: int) -> None:
+        # CR: This class does 2 very different things, it gets questions, and then it uses them. This should be separated, The input should be just a bunch of questions (so not need for "use_api" or "question_number")
         self.use_api: bool = use_api
         self.num_questions: int = num_questions
         self.skips_remaining: list = [2, 2]  # Each player gets 2 skips
@@ -39,14 +45,17 @@ class TriviaGame:
         self.scores: list = [0, 0]  # Player 1 and Player 2 scores
         self.current_player: bool = 0  # 0 for Player 1, 1 for Player 2
 
+    # CR: good separation of "private" functions (starting with '_') and public
     def _load_questions_from_file(self, file_path: Path) -> dict:
         if not file_path.exists():
             logger.error(f"Questions file not found at {file_path}")
             self.exit_with_error()
+        # because you are using Path, this context manager is redundant. you can just do `json.loads(file_path.read_text())` - it will take care of everything
         with file_path.open("r", encoding="utf-8") as f:
             return json.load(f)
 
     def _filter_local_question(self, questions_data: dict) -> dict:
+        # CR: this is a confusing function. I'm not sure I understand what's going on here. This is more "randomly picking" questions, not filtering them by some condition
         questions_numbers = random.sample(
             range(0, TOTAL_LOCAL_QUESTIONS), self.num_questions
         )
@@ -65,6 +74,7 @@ class TriviaGame:
         )
         return filtered
 
+    # CR: as mentioned before - all the questions fetching/loading/parsing and such should be done in a different place.
     def load_local_questions(self, file_path: Path) -> dict:
         questions_data = self._load_questions_from_file(file_path)
         return self._filter_local_question(questions_data)
@@ -80,11 +90,13 @@ class TriviaGame:
         }
 
         if not API_QUESTIONS_BASE_URL:
+            # CR: feels that most of the places where you have this pattern of "log error and exit" could have been united into 1 function that does both, or just throwing an exception and catching and logging in in the outer most stack-frame (the main function)
             logger.error("API_QUESTIONS_BASE_URL is not set in environment variables")
             self.exit_with_error()
-            
+
         response = requests.get(API_QUESTIONS_BASE_URL, params=params)
         if response.status_code != 200:
+            # CR: copy-paste
             logger.error(f"API request failed with status code {response.status_code}")
             self.exit_with_error()
 
@@ -100,6 +112,7 @@ class TriviaGame:
         logger.info(RESPONSE_CODE_DICTIONARY.get(response_result["response_code"]))
         return response_result["results"]
 
+    # CR: a bad name because its a confusing name. this is not the processing API data, it's the API's response. I was confused until I looked at the implementation
     def _process_api_data(self, api_data: list) -> dict:
         questions_dict = defaultdict(list)
         for question in api_data:
@@ -138,11 +151,13 @@ class TriviaGame:
         return questions_dict
 
     def get_available_categories(self) -> list:
+        # CR: what is 'if question' - if it's not an empty string or what?
         return [cat for cat, questions in self.questions.items() if questions]
 
     def choose_category(self) -> str | None:
         available_categories = self.get_available_categories()
 
+        # CR: this is "if it's an empty list, right?"
         if not available_categories:
             return None
 
@@ -160,6 +175,7 @@ class TriviaGame:
             except ValueError:
                 print("Please enter a number.")
 
+    # CR: working with a dict when you have a known structure that you use a lot (like for a question) is a bad idea (and, also tiring). Use pydantic, or dataclass
     def display_question(self, question_dict: dict) -> None:
         print(f"\nPlayer {self.current_player + 1}'s turn:")
         print("\n" + question_dict["question"])
@@ -168,6 +184,7 @@ class TriviaGame:
 
     def get_player_answer(self, num_answers: int) -> int:
         while True:
+            # CR: all of the printing (first 3 statements) chould have been extrate to a smaller method, to let me focus on "getting the answear"
             print(
                 f"\nPlayer {self.current_player + 1}, you have {self.skips_remaining[self.current_player]} skips remaining."
             )
